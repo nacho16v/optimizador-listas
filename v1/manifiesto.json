@@ -1,0 +1,42 @@
+{
+  "formato": 1,
+  "version": 202612050632,
+  "creado": "2026-12-05T06:32:28Z",
+  "archivos": [
+    {
+      "ruta": "listas/listas.bin",
+      "sha256": "a0aa4224bfbe3e77c685b2a9e527c07b7d30f55b2b42c531a93d7e98fcb7ae17",
+      "bytes": 6386978
+    },
+    {
+      "ruta": "listas/listas.json",
+      "sha256": "51f477cc81633c337a7c22919b20ae63bc89ff5598d0f7b4f818addfa8de06ae",
+      "bytes": 2403
+    },
+    {
+      "ruta": "datos/rastreadores.json",
+      "sha256": "9537bb84651bb2d4f0c36a46cd3375e9b750903aea5035bad1af8df57ded8817",
+      "bytes": 75234
+    },
+    {
+      "ruta": "datos/stalkerware.json",
+      "sha256": "743e6d0e74e1b2ceab1488e78c3ce18d475618218569625e0ca5a68dc349c04e",
+      "bytes": 47748
+    },
+    {
+      "ruta": "datos/desinstalables.json",
+      "sha256": "f82d6cd3be6adab640cd2f46b03799dfd6288d89f103dd0ffe4d440334da5881",
+      "bytes": 553598
+    },
+    {
+      "ruta": "datos/malware.bin",
+      "sha256": "4023fded8e0b9308d92f77e1c238c2c6ac64f76ca1fad2f59621f21fa5cef04b",
+      "bytes": 388731
+    },
+    {
+      "ruta": "datos/ipasn.bin",
+      "sha256": "b79cfb0c04260726979688c9ce989876dd48fefc45d7ce139fc1fb25fea98da2",
+      "bytes": 11004855
+    }
+  ]
+}
