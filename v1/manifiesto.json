@@ -1,0 +1,52 @@
+{
+  "formato": 1,
+  "version": 202701021238,
+  "creado": "2027-01-02T12:38:24Z",
+  "archivos": [
+    {
+      "ruta": "listas/listas.bin",
+      "sha256": "b2ec5c155c0b7fbdce3bfbc1ae49537d0bbe0911cf0de7fcf0c4856e0fd1faf4",
+      "bytes": 5776528
+    },
+    {
+      "ruta": "listas/listas.json",
+      "sha256": "87f7a837405488abdc429c0cd617e6185d7d1b7a2bda7296504965303ef4242d",
+      "bytes": 3340
+    },
+    {
+      "ruta": "datos/rastreadores.json",
+      "sha256": "be5665aa5173772aca57b14342a91c68b7b9329191606cbf69b9fecbea2378ae",
+      "bytes": 77281
+    },
+    {
+      "ruta": "datos/stalkerware.json",
+      "sha256": "1039b31d1f6fccef11cf5a8f9c74d46d9e0fc5f6ef0905429122bce2d0a4661b",
+      "bytes": 47945
+    },
+    {
+      "ruta": "datos/desinstalables.json",
+      "sha256": "ead1c776137486f77e40ef36a3fea15e31ab028a691fe0cd2ccd045497be950c",
+      "bytes": 555462
+    },
+    {
+      "ruta": "datos/malware.bin",
+      "sha256": "9dbdadf8d4b2dcae4c098f8675cb3728244e899a2196a104d588d6cf42803578",
+      "bytes": 446745
+    },
+    {
+      "ruta": "datos/ipasn.bin",
+      "sha256": "168784cb8d43461622e7234d546f5465ac967838f81d618d80fc14c2d35aff3a",
+      "bytes": 11089469
+    },
+    {
+      "ruta": "datos/redes-delictivas.txt",
+      "sha256": "1f6c51dc48b94c4726a14c78e40316df0bf1f56da1341e94e2cfbfc03f622435",
+      "bytes": 29334
+    },
+    {
+      "ruta": "datos/extensiones-abusadas.txt",
+      "sha256": "43180c4610fa3f39020336109e12e0fea1c439180a4974972d511585b9461b22",
+      "bytes": 129
+    }
+  ]
+}
